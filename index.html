@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Filtrom: Android APK download</title>
+<meta name="description" content="Filtrom Android app ka APK yahan se download karo.">
+<style>
+  :root {
+    --bg: #f6f7fb;
+    --ink: #14172b;
+    --muted: #5b6078;
+    --brand: #3b3bf5;
+    --brand-ink: #ffffff;
+    --card: #ffffff;
+    --line: #e2e4ef;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f1120;
+      --ink: #eef0ff;
+      --muted: #9ba0bd;
+      --brand: #6f6fff;
+      --brand-ink: #0f1120;
+      --card: #181b30;
+      --line: #2a2e4a;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.5;
+    padding: env(safe-area-inset-top, 0) 0 env(safe-area-inset-bottom, 0);
+  }
+  main { max-width: 480px; margin: 0 auto; padding: 40px 20px 56px; }
+  .logo {
+    width: 88px; height: 88px; border-radius: 22px;
+    background: var(--brand); color: var(--brand-ink);
+    display: grid; place-items: center;
+    font-size: 44px; font-weight: 800;
+    overflow: hidden;
+  }
+  .logo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  h1 { font-size: 2rem; margin: 20px 0 6px; letter-spacing: -0.02em; }
+  .desc { color: var(--muted); margin: 0 0 24px; font-size: 1.05rem; }
+  .btn {
+    display: block; width: 100%; text-align: center; text-decoration: none;
+    background: var(--brand); color: var(--brand-ink);
+    font-weight: 700; font-size: 1.1rem;
+    padding: 16px 20px; border-radius: 14px;
+  }
+  .btn:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+  .meta { color: var(--muted); font-size: .9rem; margin: 10px 0 0; text-align: center; }
+  .guide {
+    margin-top: 32px; background: var(--card);
+    border: 1px solid var(--line); border-radius: 16px; padding: 20px;
+  }
+  .guide h2 { font-size: 1.1rem; margin: 0 0 10px; }
+  .guide ol { margin: 0; padding-left: 20px; }
+  .guide li { margin: 8px 0; }
+  .note { color: var(--muted); font-size: .9rem; margin-top: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="logo" id="logo">F</div>
+  <h1>Filtrom</h1>
+  <p class="desc">Filtrom ka Android app. APK download karo aur seedha apne phone me install karo.</p>
+
+  <a class="btn" id="dl" href="https://github.com/ironman85959-sudo/filtrom-download/releases/latest/download/Filtrom.apk">Download APK</a>
+  <p class="meta">Android 7.0 ya usse upar</p>
+
+  <section class="guide">
+    <h2>Install kaise kare</h2>
+    <ol>
+      <li>Upar <b>Download APK</b> dabao.</li>
+      <li>Download hone ke baad file kholo.</li>
+      <li>Agar phone roke, to <b>Settings</b> me jaake is browser ko <b>Install unknown apps</b> ki permission do.</li>
+      <li><b>Install</b> dabao aur app khol lo.</li>
+    </ol>
+    <p class="note">Ye app Play Store pe nahi hai, isliye phone warning dikha sakta hai. Ye normal hai.</p>
+  </section>
+</main>
+<script>
+  // Logo: agar repo me logo.png daala hai to wo dikhega, warna "F" letter.
+  var img = new Image();
+  img.alt = "Filtrom logo";
+  img.onload = function () {
+    var l = document.getElementById("logo");
+    l.textContent = "";
+    l.appendChild(img);
+  };
+  img.src = "logo.png";
+</script>
+</body>
+</html>
